@@ -120,13 +120,13 @@
             // 
             // label1
             // 
-            label1.AutoSize = true;
             label1.Dock = DockStyle.Top;
             label1.Location = new Point(0, 0);
             label1.Name = "label1";
-            label1.Size = new Size(276, 32);
+            label1.Size = new Size(1475, 32);
             label1.TabIndex = 0;
             label1.Text = "SE-RI'S CHOICE PAYROLL";
+            label1.TextAlign = ContentAlignment.TopCenter;
             // 
             // gbxEmployee
             // 
@@ -360,6 +360,7 @@
             // 
             txtBasicIncome.Location = new Point(299, 141);
             txtBasicIncome.Name = "txtBasicIncome";
+            txtBasicIncome.ReadOnly = true;
             txtBasicIncome.Size = new Size(280, 39);
             txtBasicIncome.TabIndex = 7;
             // 
@@ -428,6 +429,7 @@
             // 
             txtHonorIncome.Location = new Point(299, 141);
             txtHonorIncome.Name = "txtHonorIncome";
+            txtHonorIncome.ReadOnly = true;
             txtHonorIncome.Size = new Size(280, 39);
             txtHonorIncome.TabIndex = 7;
             // 
@@ -495,6 +497,7 @@
             // 
             txtOtherIncome.Location = new Point(293, 140);
             txtOtherIncome.Name = "txtOtherIncome";
+            txtOtherIncome.ReadOnly = true;
             txtOtherIncome.Size = new Size(280, 39);
             txtOtherIncome.TabIndex = 7;
             // 
@@ -560,6 +563,7 @@
             // 
             txtNetIncome.Location = new Point(299, 101);
             txtNetIncome.Name = "txtNetIncome";
+            txtNetIncome.ReadOnly = true;
             txtNetIncome.Size = new Size(280, 39);
             txtNetIncome.TabIndex = 11;
             // 
@@ -567,6 +571,7 @@
             // 
             txtGrossIncome.Location = new Point(299, 52);
             txtGrossIncome.Name = "txtGrossIncome";
+            txtGrossIncome.ReadOnly = true;
             txtGrossIncome.Size = new Size(280, 39);
             txtGrossIncome.TabIndex = 9;
             // 
@@ -629,6 +634,7 @@
             // 
             txtPagibigContri.Location = new Point(311, 141);
             txtPagibigContri.Name = "txtPagibigContri";
+            txtPagibigContri.ReadOnly = true;
             txtPagibigContri.Size = new Size(280, 39);
             txtPagibigContri.TabIndex = 7;
             // 
@@ -816,6 +822,7 @@
             // 
             txtTotalDeduc.Location = new Point(311, 42);
             txtTotalDeduc.Name = "txtTotalDeduc";
+            txtTotalDeduc.ReadOnly = true;
             txtTotalDeduc.Size = new Size(280, 39);
             txtTotalDeduc.TabIndex = 15;
             // 
@@ -857,6 +864,7 @@
             btnSave.TabIndex = 14;
             btnSave.Text = "SAVE";
             btnSave.UseVisualStyleBackColor = true;
+            btnSave.Click += btnSave_Click;
             // 
             // btnUpdate
             // 
@@ -875,12 +883,13 @@
             btnNew.TabIndex = 16;
             btnNew.Text = "NEW";
             btnNew.UseVisualStyleBackColor = true;
+            btnNew.Click += btnNew_Click;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1573, 1368);
+            ClientSize = new Size(1475, 1368);
             Controls.Add(btnNew);
             Controls.Add(btnUpdate);
             Controls.Add(btnSave);
@@ -897,6 +906,7 @@
             Controls.Add(label1);
             Name = "Form1";
             Text = "Payroll System";
+            Load += Form1_Load;
             gbxEmployee.ResumeLayout(false);
             gbxEmployee.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
@@ -915,7 +925,6 @@
             gbxDeducSum.ResumeLayout(false);
             gbxDeducSum.PerformLayout();
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion
