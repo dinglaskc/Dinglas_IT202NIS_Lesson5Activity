@@ -60,5 +60,10 @@ namespace PayrollSystem
         {
 
         }
+
+        private void lblEmployeeCode_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

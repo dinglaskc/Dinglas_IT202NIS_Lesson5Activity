@@ -137,7 +137,6 @@ namespace PayrollSystem
             try
             {
 
-
                 string emp_num = txtEmploNum.Text;
                 string dep = txtDept.Text;
                 string cutoff = txtPaydate.Text;
@@ -164,6 +163,33 @@ namespace PayrollSystem
             }
 
 
+        }
+
+        private void btnUpdate_Click(object sender, EventArgs e)
+        {
+            // Clear all input and output fields
+            txtBasicRate.Clear();
+            txtBasicHours.Clear();
+            txtBasicIncome.Clear();
+            txtHonorRate.Clear();
+            txtHonorHours.Clear();
+            txtHonorIncome.Clear();
+            txtOtherRate.Clear();
+            txtOtherHours.Clear();
+            txtOtherIncome.Clear();
+            txtGrossIncome.Clear();
+            txtSSSContri.Clear();
+            txtPhilHealthContri.Clear();
+            txtPagibigContri.Clear();
+            txtIncomeTaxContri.Clear();
+            txtSSSLoan.Clear();
+            txtPagibigLoan.Clear();
+            txtFacultySavings.Clear();
+            txtFacultyLoan.Clear();
+            txtSalaryLoan.Clear();
+            txtOtherLoans.Clear();
+            txtTotalDeduc.Clear();
+            txtNetIncome.Clear();
         }
     }
 }
