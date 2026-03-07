@@ -531,7 +531,7 @@
             // groupBox3
             // 
             groupBox3.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            groupBox3.Location = new Point(796, 132);
+            groupBox3.Location = new Point(16, 353);
             groupBox3.Margin = new Padding(2, 1, 2, 1);
             groupBox3.Name = "groupBox3";
             groupBox3.Padding = new Padding(2, 1, 2, 1);
@@ -566,7 +566,7 @@
             // 
             label34.AutoSize = true;
             label34.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            label34.Location = new Point(798, 314);
+            label34.Location = new Point(18, 535);
             label34.Margin = new Padding(2, 0, 2, 0);
             label34.Name = "label34";
             label34.Size = new Size(66, 15);
@@ -577,7 +577,7 @@
             // 
             label35.AutoSize = true;
             label35.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            label35.Location = new Point(798, 340);
+            label35.Location = new Point(413, 353);
             label35.Margin = new Padding(2, 0, 2, 0);
             label35.Name = "label35";
             label35.Size = new Size(110, 15);
@@ -588,7 +588,7 @@
             // 
             label36.AutoSize = true;
             label36.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            label36.Location = new Point(798, 360);
+            label36.Location = new Point(413, 373);
             label36.Margin = new Padding(2, 0, 2, 0);
             label36.Name = "label36";
             label36.Size = new Size(83, 15);
@@ -599,7 +599,7 @@
             // 
             label37.AutoSize = true;
             label37.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
-            label37.Location = new Point(798, 379);
+            label37.Location = new Point(413, 392);
             label37.Margin = new Padding(2, 0, 2, 0);
             label37.Name = "label37";
             label37.Size = new Size(52, 15);
@@ -609,7 +609,7 @@
             // lblGrossIncome
             // 
             lblGrossIncome.AutoSize = true;
-            lblGrossIncome.Location = new Point(989, 340);
+            lblGrossIncome.Location = new Point(604, 353);
             lblGrossIncome.Margin = new Padding(2, 0, 2, 0);
             lblGrossIncome.Name = "lblGrossIncome";
             lblGrossIncome.Size = new Size(12, 15);
@@ -619,7 +619,7 @@
             // lblDeductions
             // 
             lblDeductions.AutoSize = true;
-            lblDeductions.Location = new Point(989, 360);
+            lblDeductions.Location = new Point(604, 373);
             lblDeductions.Margin = new Padding(2, 0, 2, 0);
             lblDeductions.Name = "lblDeductions";
             lblDeductions.Size = new Size(12, 15);
@@ -629,7 +629,7 @@
             // lblNetPay
             // 
             lblNetPay.AutoSize = true;
-            lblNetPay.Location = new Point(989, 383);
+            lblNetPay.Location = new Point(604, 396);
             lblNetPay.Margin = new Padding(2, 0, 2, 0);
             lblNetPay.Name = "lblNetPay";
             lblNetPay.Size = new Size(12, 15);
@@ -659,7 +659,7 @@
             // lblTotalOvertime
             // 
             lblTotalOvertime.AutoSize = true;
-            lblTotalOvertime.Location = new Point(1123, 314);
+            lblTotalOvertime.Location = new Point(331, 535);
             lblTotalOvertime.Margin = new Padding(2, 0, 2, 0);
             lblTotalOvertime.Name = "lblTotalOvertime";
             lblTotalOvertime.Size = new Size(12, 15);
@@ -670,7 +670,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1036, 463);
+            ClientSize = new Size(807, 565);
             Controls.Add(lblTotalOvertime);
             Controls.Add(lblTotalDeduc);
             Controls.Add(lblTotalEarnings);
